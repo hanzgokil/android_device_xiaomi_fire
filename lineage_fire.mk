@@ -11,6 +11,16 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/xiaomi/fire/device.mk)
 
+# Lunaris flags (bring-up: vanilla, minimal)
+WITH_GMS := false
+WITH_BCR := true
+TARGET_OPTIMIZED_DEXOPT := false
+TARGET_CUSTOM_UDFPS := false
+TARGET_ENABLE_BLUR := false
+SURFACE_FLINGER_BOOST := false
+USE_REALITY_ENGINE := false
+USE_ADVANCED_DISPLAY_COLOR := false
+
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
