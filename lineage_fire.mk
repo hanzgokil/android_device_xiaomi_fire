@@ -16,7 +16,7 @@ WITH_GMS := false
 WITH_BCR := true
 TARGET_OPTIMIZED_DEXOPT := false
 TARGET_CUSTOM_UDFPS := false
-TARGET_ENABLE_BLUR := false
+TARGET_ENABLE_BLUR := true
 SURFACE_FLINGER_BOOST := false
 USE_REALITY_ENGINE := false
 USE_ADVANCED_DISPLAY_COLOR := false
@@ -42,3 +42,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=$(PRODUCT_SYSTEM_NAME) \
     ProductModel=$(PRODUCT_SYSTEM_DEVICE) \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
+
+# Maintainer
+PRODUCT_SYSTEM_PROPERTIES += ro.lunaris.maintainer=Hanz
