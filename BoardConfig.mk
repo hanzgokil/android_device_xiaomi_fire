@@ -190,3 +190,7 @@ WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
 # Inherit the proprietary files
 include vendor/xiaomi/fire/BoardConfigVendor.mk
+
+# Keep firmware (preloader, lk, tee, modem, etc.) out of the OTA payload.
+# Flash only logical partitions; firmware stays as already on the device.
+AB_OTA_PARTITIONS := $(filter-out gz lk logo md1img preloader_raw scp spmfw sspm tee,$(AB_OTA_PARTITIONS))
