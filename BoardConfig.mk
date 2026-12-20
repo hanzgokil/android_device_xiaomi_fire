@@ -194,3 +194,9 @@ include vendor/xiaomi/fire/BoardConfigVendor.mk
 # Keep firmware (preloader, lk, tee, modem, etc.) out of the OTA payload.
 # Flash only logical partitions; firmware stays as already on the device.
 AB_OTA_PARTITIONS := $(filter-out gz lk logo md1img preloader_raw scp spmfw sspm tee,$(AB_OTA_PARTITIONS))
+
+# MediaTek WiFi HAL wrapper: vendor blob is Android 14 (pre U QPR2, pre Baklava QPR0)
+SOONG_CONFIG_NAMESPACES += mediatek_wifi_hal
+SOONG_CONFIG_mediatek_wifi_hal += use_pre_u_qpr2_struct use_pre_baklava_qpr0_struct
+SOONG_CONFIG_mediatek_wifi_hal_use_pre_u_qpr2_struct := true
+SOONG_CONFIG_mediatek_wifi_hal_use_pre_baklava_qpr0_struct := true
