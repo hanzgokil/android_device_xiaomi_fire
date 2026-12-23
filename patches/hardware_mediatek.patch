@@ -1,0 +1,39 @@
+diff --git a/libaedv/Android.bp b/libaedv/Android.bp
+index 30cba5d..c4a0b3a 100644
+--- a/libaedv/Android.bp
++++ b/libaedv/Android.bp
+@@ -3,12 +3,6 @@
+ // SPDX-License-Identifier: Apache-2.0
+ //
+ 
+-cc_library_shared {
+-    name: "libaedv",
+-    vendor: true,
+-    srcs: ["aee.c"],
+-}
+-
+ cc_library_shared {
+     name: "libladder",
+     vendor: true,
+diff --git a/wlan/libwifi-hal-wrapper/Android.bp b/wlan/libwifi-hal-wrapper/Android.bp
+index bca345f..d66ca89 100644
+--- a/wlan/libwifi-hal-wrapper/Android.bp
++++ b/wlan/libwifi-hal-wrapper/Android.bp
+@@ -19,13 +19,10 @@ cc_library_shared {
+         "liblog",
+         "wifi_legacy",
+     ],
+-    cflags: select(soong_config_variable("mediatek_wifi_hal", "use_pre_u_qpr2_struct"), {
+-        true: ["-DUSE_PRE_U_QPR2_STRUCT"],
+-        default: [],
+-    }) + select(soong_config_variable("mediatek_wifi_hal", "use_pre_baklava_qpr0_struct"), {
+-        true: ["-DUSE_PRE_BAKLAVA_QPR0_STRUCT"],
+-        default: [],
+-    }),
++    cflags: [
++        "-DUSE_PRE_U_QPR2_STRUCT",
++        "-DUSE_PRE_BAKLAVA_QPR0_STRUCT",
++    ],
+ }
+ 
+ prebuilt_etc {
