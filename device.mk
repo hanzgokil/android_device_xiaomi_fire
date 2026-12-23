@@ -347,3 +347,7 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/fire/fire-vendor.mk)
+
+# USB tethering: kernel cuma punya rndis, bukan mtk_rndis
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/etc/init.fire.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fire.usb.rc
