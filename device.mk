@@ -267,7 +267,6 @@ PRODUCT_PACKAGES += \
 # Properties
 include $(LOCAL_PATH)/vendor_logtag.mk
 
-$(call soong_config_set_bool,mediatek_gadget,use_custom_usb_gadget_rc,true)
 $(call soong_config_set_bool,android_hardware_mediatek_usb,audio_accessory_supported,true)
 
 # Rootdir
@@ -322,7 +321,7 @@ PRODUCT_COPY_FILES += \
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.mediatek \
-    android.hardware.usb.gadget@1.2-service
+    android.hardware.usb.gadget-service.mediatek
 
 # UFFD GC
 PRODUCT_ENABLE_UFFD_GC := true
