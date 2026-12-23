@@ -122,6 +122,10 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
+    fire_fp_fpc_symlink \
+    fire_fp_goodix_symlink
+
+PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi \
     vendor.xiaomi.hardware.fx.tunnel@1.0.vendor \
     vendor.xiaomi.hardware.fingerprintextension@1.0.vendor \

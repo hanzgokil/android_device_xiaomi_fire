@@ -9,3 +9,19 @@ soong_namespace {
         "hardware/xiaomi",
     ],
 }
+
+// The fingerprint service asks for classes "fpc"/"goodix", so libhardware
+// looks for fingerprint.<class>.<variant>.so and never finds the blob names.
+install_symlink {
+    name: "fire_fp_fpc_symlink",
+    vendor: true,
+    installed_location: "lib64/hw/fingerprint.fpc.default.so",
+    symlink_target: "fingerprint.fpc.so",
+}
+
+install_symlink {
+    name: "fire_fp_goodix_symlink",
+    vendor: true,
+    installed_location: "lib64/hw/fingerprint.goodix.default.so",
+    symlink_target: "fingerprint.goodix.so",
+}
