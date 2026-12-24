@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="fire-gh" fetch="https://github.com/" />
+
+  <project remote="fire-gh" name="hanzgokil/android_device_xiaomi_fire" path="device/xiaomi/fire" revision="crdroid-17" clone-depth="1" />
+  <project remote="fire-gh" name="MoonL1ght-Team/proprietary_vendor_xiaomi_fire" path="vendor/xiaomi/fire" revision="16.0" clone-depth="1" />
+  <project remote="fire-gh" name="crdroidandroid/android_kernel_xiaomi_fire" path="kernel/xiaomi/fire" revision="16.0" clone-depth="1" />
+  <project remote="fire-gh" name="crdroidandroid/android_hardware_mediatek" path="hardware/mediatek" revision="16.0" clone-depth="1" />
+  <project remote="fire-gh" name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" revision="lineage-24.0" clone-depth="1" />
+  <project remote="fire-gh" name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" revision="lineage-24.0" clone-depth="1" />
+</manifest>
