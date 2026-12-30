@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lunaris_device_message">Redmi 12 4G</string>
+    <string name="lunaris_processor_code_message">MediaTek Helio G88</string>
+    <string name="lunaris_battery_type_message">5000 mAh</string>
+    <string name="lunaris_screen_message">6.79\" FHD+ IPS 90Hz</string>
+</resources>
